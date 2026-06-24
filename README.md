@@ -15,6 +15,14 @@
 - Building **Finance & Operations** extensions and integrations
 - Exploring advanced **Power Platform** capabilities (Power Apps, Power Automate, Power BI)
 
+### 🧭 My Area
+
+![Dynamics 365 CE](https://img.shields.io/badge/Dynamics%20365%20CE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Dynamics 365 FO](https://img.shields.io/badge/Dynamics%20365%20FO-8A2BE2?style=for-the-badge&logo=microsoft&logoColor=white)
+![Power Platform](https://img.shields.io/badge/Power%20Platform-7022C8?style=for-the-badge&logo=microsoft-power-platform&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+
 ### 🌱 Learning & Growth
 - Deepening expertise in **Microsoft Business Applications**
 - Contributing to the community through blog posts and GitBook documentation
