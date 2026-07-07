@@ -30,7 +30,7 @@
 ### 📫 How to Reach Me
 - **GitHub:** [github.com/antrung699](https://github.com/antrung699)
 - **LinkedIn:** [linkedin.com/in/ntdasia](https://www.linkedin.com/in/ntdasia/)
-- **Email:** (you can add your email here)
+- **Email:** antrung699@gmail.com
 
 ---
 
